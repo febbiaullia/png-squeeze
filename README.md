@@ -1,8 +1,8 @@
 # png-squeeze
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)
-![repo](https://img.shields.io/badge/github-febbiaullia%2Fpng--squeeze-black)
-![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/febbiaullia/png-squeeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/febbiaullia/png-squeeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
 
 Re-encodes each 1280x720 RGBA screenshot as the smallest lossless PNG it can manage:
 colour-type and palette reduction, per-row filter search (including brute force),
